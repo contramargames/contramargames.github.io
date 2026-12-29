@@ -1,0 +1,24 @@
+@font-face{font-family:'Saira';font-weight:400;font-display:swap;src:url(/letras/saira-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Saira';font-weight:600;font-display:swap;src:url(/letras/saira-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Saira Condensed';font-weight:600;font-display:swap;src:url(/letras/saira-condensed-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Saira Condensed';font-weight:700;font-display:swap;src:url(/letras/saira-condensed-latin-700-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171b21);--ink:light-dark(#1b1f24,#eceae4);--oliva:light-dark(#47532f,#303a20);--rojo:light-dark(#a81f2b,#ff8a86);--raya:light-dark(#d5d8cf,#3a414b);--suave:light-dark(#eef0e8,#20262d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed","Arial Narrow",sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px);font-weight:700}h2{font-size:clamp(29px,4.4vw,40px);font-weight:700}h3{font-size:23px;font-weight:600;margin-top:30px}
+p,ul,ol{margin:12px 0 0;max-width:68ch}li{margin-top:7px}a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+section{padding:clamp(36px,5vw,64px) max(5vw,16px)}section>*{max-width:940px;margin-inline:auto}section>p,section>ul,section>ol{max-width:940px;padding-right:max(0px,calc(100% - 68ch))}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+header{background:var(--oliva);color:#fff}header img{display:block;width:100%;height:clamp(210px,40vw,430px);object-fit:cover;object-position:60% 42%}
+header>div{padding:26px max(5vw,16px) 34px}header>div>*{max-width:940px;margin-inline:auto}nav{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:16px}nav a{min-height:44px;display:flex;align-items:center;font-weight:600}
+.aviso{background:#ffe08a;color:#2b2100;padding:12px max(5vw,16px);margin:0;max-width:none}
+
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--raya)}thead th{font-weight:600;color:var(--rojo)}tbody th{font-weight:600;width:25%}
+@media(max-width:640px){thead{display:none}tr{display:block;padding:12px 0;border-bottom:1px solid var(--raya)}tbody th,td{display:block;width:auto;border:0;padding:2px 0}td::before{content:attr(data-l) ": ";font-weight:600;color:var(--rojo)}}
+#borrar{background:var(--suave)}#borrar ol{padding-left:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;padding-right:0}#borrar ol li{background:var(--oliva);color:#fff;padding:18px;margin:0;font-weight:600}#contacto{background:var(--oliva);color:#fff}#contacto a{font:700 clamp(23px,5vw,40px)/1.2 "Saira Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere}
+.portada{min-height:100svh;display:grid;align-content:end;color:#fff;background:#20262d url(/barrena/portada.jpg) 60% 35%/cover;padding:0}
+.portada>div{background:var(--oliva);max-width:none;margin:0;padding:30px max(5vw,16px) 40px}.portada a{font-weight:600}
+#privacidad>h2:first-child,#borrar>h2:first-child,#condiciones>h2:first-child{display:none}#borrar>h3:nth-child(2),#privacidad>h3:nth-child(2),#condiciones>h3:nth-child(2){margin-top:0}
