@@ -21,4 +21,4 @@ table{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}th,td{t
 #borrar{background:var(--suave)}#borrar ol{padding-left:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;padding-right:0}#borrar ol li{background:var(--oliva);color:#fff;padding:18px;margin:0;font-weight:600}#contacto{background:var(--oliva);color:#fff}#contacto a{font:700 clamp(23px,5vw,40px)/1.2 "Saira Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere}
 .portada{min-height:100svh;display:grid;align-content:end;color:#fff;background:#20262d url(/barrena/portada.jpg) 60% 35%/cover;padding:0}
 .portada>div{background:var(--oliva);max-width:none;margin:0;padding:30px max(5vw,16px) 40px}.portada a{font-weight:600}
-#privacidad>h2:first-child,#borrar>h2:first-child,#condiciones>h2:first-child{display:none}#borrar>h3:nth-child(2),#privacidad>h3:nth-child(2),#condiciones>h3:nth-child(2){margin-top:0}
+#privacidad>h2:first-child,#borrar>h2:first-child,#condiciones>h2:first-child{display:none}#borrar>h3:nth-child(2),#privacidad>h3:nth-child(2),#condiciones>h3:nth-child(2),#creditos>h3:first-child{margin-top:0}
